@@ -1,0 +1,15 @@
+{
+  "version": "6.4.1",
+  "date": "2026-12-01",
+  "installateur": "https://raw.githubusercontent.com/NoCodeNoobie/coc-farm-bot-versions/main/CoC-Farm-Bot-installation-6.4.1.exe",
+  "sha256": "ac124aa1b19412dfc4acc8012a8b38ac6de9dc58af0fb87f9fa2bf77680e93cf",
+  "taille": 54668166,
+  "nouveautes": [
+    "Nouveau : rapport des comptes. Le bot fait le tour de tes comptes et montre les réserves, les ouvriers libres, le labo, l'animalerie et chaque amélioration en cours avec son temps restant (page Rapport des comptes, ou touche V).",
+    "Changement de compte par le nom dans la liste Supercell ID (menu des comptes, touches N puis L).",
+    "Changer de compte depuis le téléphone : ordre « compte » (ntfy ou Telegram).",
+    "Statistiques du jour, par compte et par armée : ce qui rapporte le plus par heure.",
+    "Fin de combat intelligente, au choix : le combat se termine dès que le butin ne baisse plus.",
+    "La croix des paramètres du jeu est reconnue : le bot ne reste plus coincé sur cette fenêtre."
+  ]
+}
