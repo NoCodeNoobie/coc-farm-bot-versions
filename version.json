@@ -1,0 +1,12 @@
+{
+  "version": "6.11.0",
+  "date": "2026-12-19",
+  "installateur": "https://raw.githubusercontent.com/NoCodeNoobie/coc-farm-bot-versions/main/CoC-Farm-Bot-installation-6.11.0.exe",
+  "sha256": "255f779c1291b7dbd86bb901e644802b9bb0fa3fde4ae1856bc6cdb6e2330080",
+  "taille": 54784106,
+  "nouveautes": [
+    "Noms des comptes lus par l'OCR de Windows : plus de compte pris pour un autre",
+    "Liste des comptes parcourue jusqu'au bout, ouverte et exportée sans séquence",
+    "Case à cocher pour utiliser ou non un compte"
+  ]
+}
